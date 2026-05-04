@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto e Interacción - Mon Laferte</title>
+    <style>
+        body {
+            background: radial-gradient(circle, #3a0000 0%, #0b0b0b 100%);
+            background-attachment: fixed;
+            color: #ffffff;
+            font-family: 'Verdana', sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(to right, #990000, #000000);
+            padding: 30px;
+            text-align: center;
+            border-bottom: 4px solid #ff0000;
+        }
+        h1, h2, h3 {
+            font-family: 'Georgia', serif;
+            letter-spacing: 2px;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+        main {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            text-align: center;
+        }
+        .form-container {
+            background-color: rgba(0, 0, 0, 0.7);
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid #990000;
+            box-shadow: 0 0 20px rgba(153, 0, 0, 0.4);
+            text-align: left;
+            margin-bottom: 30px;
+        }
+        .img-contacto {
+            border: 3px solid #990000;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            background-color: #1a1a1a;
+            border: 1px solid #990000;
+            color: white;
+            border-radius: 5px;
+            box-sizing: border-box;
+            resize: none; /* Evita que el cuadro de texto se salga de lugar */
+        }
+        .btn-enviar {
+            background-color: #990000;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-weight: bold;
+            cursor: pointer;
+            text-transform: uppercase;
+            width: auto;
+            margin-top: 10px;
+        }
+        table {
+            width: 100%;
+            margin-top: 30px;
+            border-collapse: collapse;
+            background-color: rgba(153, 0, 0, 0.1);
+        }
+        th, td {
+            border: 1px solid #990000;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #990000;
+            text-align: center;
+        }
+        .personal-data-box {
+            border: 2px solid #990000;
+            background-color: rgba(0, 0, 0, 0.8);
+            padding: 25px;
+            margin-top: 40px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .social-link {
+            display: block;
+            margin: 15px 0;
+            color: #ff4d4d;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+        .social-link img, td img {
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+        footer {
+            border: 2px solid #990000;
+            background-color: rgba(0, 0, 0, 0.8);
+            padding: 20px;
+            margin: 50px auto;
+            width: 80%;
+            text-align: center;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>CONTACTO Y COMUNIDAD</h1>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="Biografia.html">Biografía</a></li>
+                <li><a href="Discografia.html">Discografía</a></li>
+                <li><a href="Exitos.html">Éxitos</a></li>
+                <li><a href="Activismo.html">Activismo</a></li>
+                <li><a href="Arte.html">Pinturas y Arte</a></li>
+                <li><a href="Contacto.html">Contactos</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="form-container">
+            <img src="../img/contacto.jpg" alt="Mon Laferte Contacto" width="400" class="img-contacto">
+            <h2>Encuesta para Fans</h2>
+            <form action="#">
+                <label>Nombre Completo:</label>
+                <input type="text" placeholder="Escribe tu nombre..." required>
+                <label>Correo Electrónico:</label>
+                <input type="email" placeholder="correo@ejemplo.com" required>
+                <label>¿Cuál es tu álbum favorito?</label>
+                <select>
+                    <option>Desechable (2011)</option>
+                    <option>Tornasol (2013)</option>
+                    <option>Mon Laferte Vol. 1 (2015)</option>
+                    <option>La Trenza (2017)</option>
+                    <option>Norma (2018)</option>
+                    <option>Seis (2021)</option>
+                    <option>1940 Carmen (2021)</option>
+                    <option>Autopoiética (2023)</option>
+                </select>
+                <label>Mensaje o sugerencia:</label>
+                <textarea rows="6" placeholder="Escribe aquí tus comentarios..."></textarea>
+                <button type="submit" class="btn-enviar">Enviar Información</button>
+            </form>
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Plataforma Mon Laferte</th>
+                    <th>Enlace Oficial</th>
+                    <th>Tipo de Contenido</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><img src="../img/ig_logo.png" width="20"> Instagram</td>
+                    <td><a href="https://www.instagram.com/monlaferte" target="_blank" style="color: #ff4d4d;">@monlaferte</a></td>
+                    <td>Fotos y Arte</td>
+                </tr>
+                <tr>
+                    <td><img src="../img/yt_logo.png" width="20"> YouTube</td>
+                    <td><a href="https://www.youtube.com/user/monlaferte" target="_blank" style="color: #ff4d4d;">Canal Oficial</a></td>
+                    <td>Videos Musicales</td>
+                </tr>
+            </tbody>
+        </table>
+        <div class="personal-data-box">
+            <h3>Información del Estudiante</h3>
+            <p><strong>Autor:</strong> Ludwig Russell Rojas Vidaurre</p>
+            <p><strong>WhatsApp:</strong> 77761451</p>
+            <p><strong>Email:</strong> rojas.lr0809@gmail.com</p>
+            <div style="margin-top: 20px;">
+                <a href="https://www.facebook.com/share/1AxZf6LEWK/" class="social-link" target="_blank">
+                    <img src="../img/fb_logo.png" width="25"> Ludwig Russell Rojas Vidaurre
+                </a>
+                <a href="https://www.instagram.com/ludwigrussellrojasvidaurre?igsh=MW4wZjd2MXcxaTU=" class="social-link" target="_blank">
+                    <img src="../img/ig_logo.png" width="25"> Ludwig Russell Rojas Vidaurre
+                </a>
+                <a href="https://www.tiktok.com/@ludwiglrrv220?_r=1&_t=ZS-964GJNAznZo" class="social-link" target="_blank">
+                    <img src="../img/tk_logo.png" width="25"> Ludwig Russell Rojas Vidaurre
+                </a>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>2026 | Página creada por: <strong>Ludwig Russell Rojas Vidaurre</strong></p>
+        <p>Contacto: rojas.lr0809@gmail.com</p>
+    </footer>
+</body>
+</html>
